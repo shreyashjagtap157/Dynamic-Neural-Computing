@@ -1,3 +1,12 @@
+# Current verified status — 22 October 2026
+
+> **Maturity: governed research/reference platform; external production qualification remains open.** The repository-status document records a broad conformance suite and a Phase 16 readiness decision of NO-GO because external canary outcomes and independent human approvals are missing. This is not evidence of state-of-the-art performance or production readiness.
+>
+> The latest inspected [DNC quality-gates run](https://github.com/shreyashjagtap157/Dynamic-Neural-Computing/actions/runs/30709169315) had passing jobs on Windows Python 3.12 and Ubuntu Python 3.12/3.13, but Ubuntu Python 3.11 failed one test in `tests/test_phase3_observability.py`: an exact comparison expected `0.8` and received `0.8000000000000004`. Address this numerical contract carefully, then rerun the full matrix. Do not mark the latest cross-platform gate green until all required jobs pass.
+>
+> This repository provides a governed reference execution model. Full tensor-native execution, distributed training and high-performance serving remain qualification work. No GitHub release was found in the audit.
+
+---
 # DNC — Dynamic Neural Computation
 
 A formal specification and Python implementation for researching and developing dynamic neural computing systems.
