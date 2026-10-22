@@ -1,4 +1,6 @@
-# Current verified status — 22 October 2026
+# DNC — Dynamic Neural Computation
+
+## Current verified status — 22 October 2026
 
 > **Maturity: governed research/reference platform; external production qualification remains open.** The repository-status document records a broad conformance suite and a Phase 16 readiness decision of NO-GO because external canary outcomes and independent human approvals are missing. This is not evidence of state-of-the-art performance or production readiness.
 >
