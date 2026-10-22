@@ -9,8 +9,6 @@
 > This repository provides a governed reference execution model. Full tensor-native execution, distributed training and high-performance serving remain qualification work. No GitHub release was found in the audit.
 
 ---
-# DNC — Dynamic Neural Computation
-
 A formal specification and Python implementation for researching and developing dynamic neural computing systems.
 
 > [!WARNING]
