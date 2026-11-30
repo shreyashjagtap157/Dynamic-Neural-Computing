@@ -130,8 +130,10 @@ class TestPhase3ExitCriteria:
         )
         suite.register_scenario(scenario)
 
-        dnc_values = [0.8] * 30
-        baseline_values = [0.6] * 30
+        # Keep realistic non-zero sample variance so the Welch test exercises
+        # its statistical path rather than a degenerate zero-variance case.
+        dnc_values = [0.795 if index % 2 == 0 else 0.805 for index in range(30)]
+        baseline_values = [0.595 if index % 2 == 0 else 0.605 for index in range(30)]
 
         mean_val, std_val, p_val, d = suite.compute_statistics(dnc_values, baseline_values)
         assert math.isclose(mean_val, 0.8, rel_tol=1e-12, abs_tol=1e-12)
